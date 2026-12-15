@@ -1,0 +1,831 @@
+.GG{
+    background-color: black;
+}
+
+.GGD{
+    background-color: white;
+}
+
+.NAVERHimage{
+    width: 30px;
+    height: 30px;
+    position: fixed;
+    right: 30px;
+    top: 95%;
+    z-index: 2;
+}
+
+.verhLOGO{
+    margin-top: 30px;
+    width: 1420px;
+    height: 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-evenly;
+    transition: 1s;
+    animation: VERHA .6s ease-out 1 both;
+}
+
+@keyframes VERHA {
+    from {opacity: 0; transform: translateY(24px)}
+    to {opacity: 1; transform: none;}
+}
+
+.LOGO{
+    scale: 1.5;
+    transition: 1s;
+}
+
+.LOGO:hover{
+    filter:
+    drop-shadow(10px 0 0px rgb(255, 0, 0))
+    drop-shadow(20px 0 0px rgb(0, 255 ,0 ))
+    drop-shadow(30px 0 0px rgb(0, 0, 255));
+}
+
+.verhLOGO:hover{
+    filter: drop-shadow(0px 0 20px rgb(255, 0, 0));
+}
+
+.verh{
+    width: 1420px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-evenly;
+    background: linear-gradient(to bottom,red 1%,black 100%);
+    opacity: 0.5;
+    position: relative;
+    top: 30px;
+    left: 50px;
+    transition: 0.5s;
+}
+
+.verh:hover{
+    opacity: 1;
+}
+
+.text{
+    background-color: linear-gradient(to bottom,red 1%,black 100%);
+    padding: 20px 10px;
+    border-radius: 5px;
+    color: aliceblue;
+    opacity: 0.5;
+    padding: 20px;
+    transition: 0.5s;
+    text-decoration: none;
+}
+
+.text:hover{
+    opacity: 1;
+    background: linear-gradient(to bottom,red 1%,black 100%);
+    padding: 25px 15px;
+}
+
+.BUTTONSWAP{
+    background-color: red;
+}
+
+.prokrutka{
+    width: 1420px;
+    height: 500px;
+    margin: 50px;
+    border: 2px solid black;
+    border-radius: 20px;
+    position: relative;
+    transition: 1s;
+}
+
+.prokrutka1{
+    width: 1420px;
+    height: 500px;
+    border-radius: 20px;
+    position: absolute;
+    animation: PROK1 10s infinite ;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+@keyframes PROK1 {
+    0%{opacity: 0;}
+    25%{opacity: 1;}
+    50%{opacity:0;}
+    75%{opacity:0;}
+    100%{opacity:0;}
+}
+
+.prokrutka2{
+    width: 1420px;
+    height: 500px;
+    border-radius: 20px;
+    position: absolute;
+    animation: PROK2 10s infinite ;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+@keyframes PROK2 {
+    25%{opacity: 0;}
+    50%{opacity:1;}
+    75%{opacity:0;}
+    100%{opacity:0;}
+}
+
+.prokrutka3{
+    width: 1420px;
+    height: 500px;
+    border-radius: 20px;
+    position: absolute;
+    animation: PROK3 10s infinite ;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+@keyframes PROK3 {
+    25%{opacity: 0;}
+    50%{opacity:0;}
+    80%{opacity:1;}
+    100%{opacity:0;}
+}
+
+.prokrutka4{
+    width: 1420px;
+    height: 500px;
+    border-radius: 20px;
+    position: absolute;
+    animation: PROK4 12.5s infinite ;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+@keyframes PROK4 {
+    25%{opacity: 0;}
+    50%{opacity:0;}
+    75%{opacity:1;}
+    100%{opacity:0;}
+}
+
+.BOOK{
+    width: 1420px;
+    height: 500px;
+    background-color: rgb(255, 255, 255);
+    margin: 50px;
+    border-radius: 10px;
+    border: 2px solid black;
+    position: relative;
+}
+
+.textBOOK{
+    width: 980px;
+    height: 480px;
+    word-break: break-word;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.BOOKlink{
+    position: absolute;
+    top: 40px;
+    right: 500px;
+    text-decoration: none;
+    background-color: aqua;
+    padding: 5px;
+    border-radius: 5px;
+    transition: 0.5s;
+    color: rgb(0, 0, 0);
+}
+
+.BOOK1{
+    width: 400px;
+    height: 480px;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    transition: 0.5s;
+    opacity: 1;
+}
+
+.BOOK1:hover{
+    opacity: 0;
+}
+
+.BOOK2{
+    width: 400px;
+    height: 480px;
+    border-radius: 10px;
+    background-repeat: no-repeat;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.BOOK2:hover{
+    opacity: 1;
+}
+
+.seredina{
+    width: 1420px;
+    height: 1000px;
+    position: relative;
+    margin: 50px;
+    display: flex;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.seredina1{
+    width: 400px;
+    height: 460px;
+    background-color: red;
+    border-radius: 20px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    word-break: break-word;
+}
+
+.seredina2{
+    width: 400px;
+    height: 460px;
+    background-color: red;
+    border-radius: 20px;
+    position: absolute;
+    top: 20px;
+    left: 510px;
+    word-break: break-word;
+}
+
+.seredina3{
+    width: 400px;
+    height: 460px;
+    background-color: red;
+    border-radius: 20px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    word-break: break-word;
+}
+
+.textSeredina{
+    margin: 15px;
+}
+
+.REPO{
+    position: absolute;
+    bottom: 20px;
+    left: 140px;
+    text-decoration: none;
+    background-color: brown;
+    padding: 5px;
+    border-radius: 5px;
+    transition: 0.5s;
+    color: white;
+}
+
+.LinkWIKI{
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    text-decoration: none;
+    background-color: aqua;
+    padding: 5px;
+    border-radius: 5px;
+    transition: 0.5s;
+    color: rgb(0, 0, 0);
+}
+
+.link:hover{
+    padding: 7px;
+    color: blue;
+}
+
+.seredinaWitcher1{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRAPJDdSM0Gi7AIhGaxaWLLkxEv3J0cZAJ6sD1mAEjlA&s=10);
+    width: 400px;
+    height: 460px;
+    background-size: cover;
+    border: 2px solid black;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    transition: 0.5s;
+}
+
+.seredinaWitcher2{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRspf_eojdWy8BxYAuuR6Xx2HJjUaqKbVrqANfPvjMUjA&s=10);
+    width: 400px;
+    height: 460px;
+    background-size: cover;
+    border: 2px solid black;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 20px;
+    left: 510px;
+    transition: 0.5s;
+}
+
+.seredinaWitcher3{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLCoJfsMfW_e-nl5PCrWdyCeTpCZT821fWx0RAtxvJ4g&s=10);
+    width: 400px;
+    height: 460px;
+    background-size: cover;
+    border: 2px solid black;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    transition: 0.5s;
+}
+
+/*.seredinaWitcher3:hover{
+    background-image: url(https://gbaike-image.cdn.bcebos.com/94cad1c8a786c9177f3e39358d6167cf3bc79f3df931/94cad1c8a786c9177f3e39358d6167cf3bc79f3df931_1_1?x-bce-process=image/format,f_auto);
+    opacity: 1;
+    width: 400px;
+    height: 460px;
+}*/
+
+.Znaki{
+    width: 1330px;
+    height: 150px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-evenly;
+    transition: 0.5s;
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-rows: repeat(2);
+    margin: 20px;
+    margin-left: 150px;
+}
+
+.Znaki1{
+    opacity: 0.5;
+    transition: 1s;
+    filter: drop-shadow(0 0 5px rgb(0,0,0));
+}
+
+.textZnaki{
+    width: 100px;
+    height: 100px;
+}
+
+.Znaki1:hover{
+    opacity: 1;
+    scale: 1.1;
+}
+
+.AARD:hover{
+    filter:
+    drop-shadow(0 0 5px rgb(0, 0, 0))
+    drop-shadow(0 0 10px rgb(0, 68, 255))
+    drop-shadow(0 0 30px rgb(0, 68, 255));
+}
+
+.QUEN:hover{
+    filter:
+    drop-shadow(0 0 5px rgb(0, 0, 0))
+    drop-shadow(0 0 10px rgb(255, 225, 0))
+    drop-shadow(0 0 30px rgb(255, 225, 0));
+}
+
+.IGNI:hover{
+    filter:
+    drop-shadow(0 0 5px rgb(0, 0, 0))
+    drop-shadow(0 0 10px rgb(255, 0, 0))
+    drop-shadow(0 0 30px rgb(255, 0, 0));
+}
+
+.YRDEN:hover{
+    filter:
+    drop-shadow(0 0 5px rgb(0, 0, 0))
+    drop-shadow(0 0 10px rgb(255, 0, 247))
+    drop-shadow(0 0 30px rgb(255, 0, 247));
+}
+
+.AXII:hover{
+    filter:
+    drop-shadow(0 0 5px rgb(0, 0, 0))
+    drop-shadow(0 0 10px rgb(0, 255, 17))
+    drop-shadow(0 0 30px rgb(0, 255, 17));
+}
+
+.skills{
+    width: 1420px;
+    height: 500px;
+    background-color: rgb(133, 0, 0);
+    border: 2px solid black;
+    margin-left: 50px;
+    border-radius: 10px;
+    transition: 0.5s;
+    position: relative;
+}
+
+.skills1{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    scale: 0.8;
+    transition: 1s;
+}
+.skills1:hover{
+    scale: 1;
+}
+
+.skills2{
+    position: absolute;
+    top: 320px;
+    right: 570px;
+    transition: 1s;
+}
+.skills2:hover{
+    scale: 1.7;
+}
+
+.skills3{
+    position: absolute;
+    top: 220px;
+    right: 0px;
+    transition: 1s;
+    scale: 0.7;
+}
+.skills3:hover{
+    scale: 0.9;
+}
+
+.skillsIMG:hover{
+    position: absolute;
+    top: 100px;
+    right: 400px;
+    z-index: 2;
+    filter:
+    drop-shadow(0 0 10px rgb(0, 0, 0));
+}
+
+.zelia{
+    width: 1420px;
+    height: 500px;
+    background-color: rgb(0, 129, 43);
+    border: 2px solid black;
+    margin: 50px;
+    border-radius: 10px;
+    transition: 0.5s;
+    position: relative;
+}
+
+.H3zelia{
+    width: 900px;
+    height: 480px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+@keyframes ZELKA {
+        0% {
+        transform: rotate(0deg) ;
+    }
+        50% {
+        transform: rotate(20deg) ;
+    }
+        100% {
+            transform: rotate(0deg);
+        }
+}
+
+.ZELS{
+    animation-name: ZELKA;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    scale: 3;
+    transition: .5s;
+    filter: drop-shadow(0 0 5px rgb(0,0,0));
+}
+
+.ZELS:hover{
+    scale: 3.4;
+}
+
+.zelia1{
+    rotate: 0deg;
+    position: absolute;
+    bottom: 100px;
+    right: 80px;
+}
+
+.zelia2{
+    rotate: 210deg;
+    position: absolute;
+    bottom: 230px;
+    right: 110px;
+}
+
+.zelia3{
+    rotate: -60deg;
+    position: absolute;
+    bottom: 330px;
+    right: 280px;
+}
+
+.zelia4{
+    rotate: -40deg;
+    position: absolute;
+    bottom: 90px;
+    right: 270px;
+}
+
+.tarantino{
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to top,red 1%,black 100%);
+    opacity: 0.5;
+    margin: 50px;
+    transition: 0.5s;
+    word-break: break-word;
+}
+
+.tarantino:hover{
+    opacity: 0.9;
+}
+
+.text1{
+    background: linear-gradient(to bottom,red 1%,black 100%);
+    text-decoration: none;
+    display: block;
+    padding: 25px;
+    border-radius: 10px;
+    opacity: 0.5;
+    transition: 0.3s;
+    color: white;
+}
+
+.text1:hover{
+    opacity: 1;
+    padding: 30px;
+}
+
+@media screen and (max-width: 1024px){
+    .verhLOGO{
+        width: 1060px;
+    }
+
+    .verh{
+        width: 940px;
+    }
+
+    .prokrutka{
+        width: 940px;
+        height: 500px;
+    }
+
+    .prokrutka1{
+        width: 940px;
+        height: 500px;
+    }
+
+    .prokrutka2{
+        width: 940px;
+        height: 500px;
+    }
+
+    .prokrutka3{
+        width: 940px;
+        height: 500px;
+    }
+
+    .prokrutka4{
+        width: 940px;
+        height: 500px;
+    }
+
+    .BOOK{
+        width: 940px;
+        height: 860px;
+    }
+
+    .textBOOK{
+        width: 920px;
+        height: 600px;
+    }
+
+    .BOOK1{
+        width: 920px;
+    }
+
+    .BOOK2{
+        width: 920px;
+    }
+
+    .BOOKlink{
+        right: 20px;
+    }
+
+    .seredina{
+        width: 960px;
+        height: 1500px;
+        grid-template-columns: repeat(2,2fr);
+    }
+
+    .seredina3{
+        top: 520px;
+        right: 50px;
+    }
+
+    .seredinaWitcher3{
+        bottom: 520px;
+        left: 20px;
+    }
+
+    .Znaki{
+        width: 960px;
+        margin-left: 85px;
+    }
+
+    .skills{
+        width: 940px;
+        height: 600px;
+    }
+
+    .skills1{
+        scale: 0.5;
+        top: 390px;
+        right: -100px;
+    }
+
+    .skills2{
+        scale: 0.9;
+        top: 360px;
+        right: 600px;
+    }
+
+    .skills3{
+        scale: 0.45;
+        top: 320px;
+        right: 130px;
+    }
+
+    .skillsIMG:hover{
+        right: 200px;
+    }
+
+    .zelia{
+        width: 940px;
+        height: 600px;
+    }
+
+    .zelia1{
+        bottom: 80px;
+        right: 80px;
+    }
+
+    .zelia2{
+        bottom: 150px;
+        right: 200px;
+    }
+
+    .zelia3{
+        bottom: 90px;
+        right: 400px;
+    }
+
+    .zelia4{
+        rotate: -100deg;
+        bottom: 90px;
+        right: 600px;
+    }
+}
+
+@media screen and (max-width: 768px){
+    .verhLOGO{
+        width: 1000px;
+    }
+
+    .verh{
+        width: 900px;
+    }
+
+    .prokrutka{
+        width: 900px;
+        height: 500px;
+    }
+
+    .prokrutka1{
+        width: 900px;
+        height: 500px;
+    }
+
+    .prokrutka2{
+        width: 900px;
+        height: 500px;
+    }
+
+    .prokrutka3{
+        width: 900px;
+        height: 500px;
+    }
+
+    .prokrutka4{
+        width: 900px;
+        height: 500px;
+    }
+
+    .BOOK{
+        width: 900px;
+        height: 860px;
+    }
+
+    .textBOOK{
+        width: 890px;
+        height: 600px;
+    }
+
+    .BOOK1{
+        width: 880px;
+    }
+
+    .BOOK2{
+        width: 880px;
+    }
+
+    .BOOKlink{
+        top: 290px;
+    }
+
+    .seredina{
+        width: 960px;
+        height: 1500px;
+        grid-template-columns: repeat(2,2fr);
+    }
+
+    .seredina3{
+        top: 520px;
+        right: 50px;
+    }
+
+    .seredinaWitcher3{
+        bottom: 520px;
+        left: 20px;
+    }
+
+    .Znaki{
+        width: 960px;
+        margin-left: 85px;
+    }
+
+    .skills{
+        width: 900px;
+        height: 600px;
+    }
+
+    .zelia{
+        width: 900px;
+        height: 600px;
+    }
+
+    .H3zelia{
+        width: 880px;
+    }
+}
+
+
+/*.SPINSPIN{
+    width: 400px;
+    height: 400px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+@keyframes SBR {
+    to { transform:rotate(1turn);}
+}
+
+@media (prefers-reduced-motion: reduce){
+    .spiner{animation: none}
+}
+
+.spiner{
+    position: absolute;
+    top: 50px;
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    border: 4px solid;
+    border-color: rgba(255, 255, 255,0.2);
+    border-top: solid rgb(0, 0, 255);
+    animation: SBR 1s linear infinite;
+}*/
